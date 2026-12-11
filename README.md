@@ -40,9 +40,9 @@ Most machine learning courses either drown you in abstract symbols without geome
 | **Lec 01** | **From Stargazers to 4D Distance by Hand** | Paradigms of ML, Feature Space & Hand-Worked Gradient Intuition | [▶ Watch 4K Video](https://youtu.be/uc1q-uyDsrw) |
 | **Lec 05** | **Hand-Coding k-NN in 15 Lines of Pure Python** | Pure-Python Distance Loops & Baseline Implementation | [▶ Watch 4K Video](https://youtu.be/DHzbvYbJUyY) |
 | **Lec 06** | **Why NumPy Arrays Run 126x Faster Than Loops** | Vectorization, Broadcasting & Memory-Contiguous Computation | [▶ Watch 4K Video](https://youtu.be/Pf1N_ZJWn6M) |
-| **Lec 10** | **Vectors, Norms & Dot Products: The Geometry of ML** | $\ell_1, \ell_2, \ell_\infty$ Norms, Cosine Similarity & Projection | [▶ Watch 4K Video](https://youtu.be/NLsVZ6exHlY) |
-| **Lec 11** | **Matrices as Linear Transformations** | Column Space, Rank, Determinant & Invertibility | [▶ Watch 4K Video](https://youtu.be/LT9Z75Arweg) |
-| **Lec 12** | **Eigenvalues & Eigenvectors Explained** | Spectral Theorem, Quadratic Forms & PCA Foundations | [▶ Watch 4K Video](https://youtu.be/4MUeEWorjgc) |
+| **Lec 10** | **Vectors, Norms & Dot Products: The Geometry of ML** | $\ell_1, \ell_2, \ell_\infty$ Norms, Cosine Similarity & Projection | [▶ Watch 4K Video](https://youtu.be/GhtiNMJ_FX0) |
+| **Lec 11** | **Matrices as Linear Transformations** | Column Space, Rank, Determinant & Invertibility | [▶ Watch 4K Video](https://youtu.be/X-b8zUjkq_Q) |
+| **Lec 12** | **Eigenvalues & Eigenvectors Explained** | Spectral Theorem, Quadratic Forms & PCA Foundations | [▶ Watch 4K Video](https://youtu.be/OP7BhDeRlYw) |
 | **Lec 13** | **Singular Value Decomposition (SVD) & Low-Rank Approximation** | $A = U\Sigma V^\top$, Eckart–Young Theorem & Image Compression | [▶ Watch 4K Video](https://youtu.be/opzr_Tdujp8) |
 | **Lec 14** | **Derivatives & Partial Derivatives** | Tangent Slopes, Stationary Points & Saddle Points | [▶ Watch 4K Video](https://youtu.be/DBqubmJl9P0) |
 | **Lec 15** | **Gradients, Directional Derivatives & The Chain Rule** | Steepest Ascent, Computation Graphs & Backprop Engine | [▶ Watch 4K Video](https://youtu.be/vZTQ8Qcai0s) |
@@ -80,9 +80,9 @@ Most machine learning courses either drown you in abstract symbols without geome
 
 | 讲次 | 标题 | 核心内容 |
 |---|---|---|
-| [第010讲](./chapters/第010讲.md) | [**有方向的数：向量与点积**](./chapters/第010讲.md) · [🎬EN Video](https://youtu.be/NLsVZ6exHlY) | 向量、范数、点积与夹角、余弦相似度 |
-| [第011讲](./chapters/第011讲.md) | [**空间的变形：矩阵与线性变换**](./chapters/第011讲.md) · [🎬中文视频](https://youtu.be/Tjs4bZCITgg) [🎬EN Video](https://youtu.be/LT9Z75Arweg) | 矩阵乘法、转置、逆矩阵的几何意义 |
-| [第012讲](./chapters/第012讲.md) | [**不变的方向：特征值与特征向量**](./chapters/第012讲.md) · [🎬EN Video](https://youtu.be/4MUeEWorjgc) | 特征分解、对称矩阵、二次型 |
+| [第010讲](./chapters/第010讲.md) | [**有方向的数：向量与点积**](./chapters/第010讲.md) · [🎬EN Video](https://youtu.be/GhtiNMJ_FX0) | 向量、范数、点积与夹角、余弦相似度 |
+| [第011讲](./chapters/第011讲.md) | [**空间的变形：矩阵与线性变换**](./chapters/第011讲.md) · [🎬中文视频](https://youtu.be/Tjs4bZCITgg) [🎬EN Video](https://youtu.be/X-b8zUjkq_Q) | 矩阵乘法、转置、逆矩阵的几何意义 |
+| [第012讲](./chapters/第012讲.md) | [**不变的方向：特征值与特征向量**](./chapters/第012讲.md) · [🎬EN Video](https://youtu.be/OP7BhDeRlYw) | 特征分解、对称矩阵、二次型 |
 | [第013讲](./chapters/第013讲.md) | [**万物皆可分解：奇异值分解**](./chapters/第013讲.md) · [🎬EN Video](https://youtu.be/opzr_Tdujp8) | SVD、低秩近似、图像压缩 |
 | [第014讲](./chapters/第014讲.md) | [**变化的速度：导数与偏导数**](./chapters/第014讲.md) · [🎬EN Video](https://youtu.be/DBqubmJl9P0) | 导数、偏导、极值条件 |
 | [第015讲](./chapters/第015讲.md) | [**最陡的方向：梯度与链式法则**](./chapters/第015讲.md) · [🎬EN Video](https://youtu.be/vZTQ8Qcai0s) | 梯度、方向导数、复合函数求导 |
