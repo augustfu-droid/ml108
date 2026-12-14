@@ -46,7 +46,7 @@ Most machine learning courses either drown you in abstract symbols without geome
 | **Lec 13** | **Singular Value Decomposition (SVD) & Low-Rank Approximation** | $A = U\Sigma V^\top$, Eckart–Young Theorem & Image Compression | [▶ Watch 4K Video](https://youtu.be/CWMgO5jYRZY) |
 | **Lec 14** | **Derivatives & Partial Derivatives** | Tangent Slopes, Stationary Points & Saddle Points | [▶ Watch 4K Video](https://youtu.be/Ty2n3G9GDsU) |
 | **Lec 15** | **Gradients, Directional Derivatives & The Chain Rule** | Steepest Ascent, Computation Graphs & Backprop Engine | [▶ Watch 4K Video](https://youtu.be/tkHwMyb5ZAA) |
-| **Lec 91** | **How Transformer Attention Works by Hand (Q, K, V & Softmax)** | Scaled Dot-Product Attention, $\sqrt{d_k}$ & Causal Masking by Hand | [▶ Watch 4K Video](https://youtu.be/yva26kfgRrc) · [⚡ Short](https://youtube.com/shorts/lW9pmH5CQUU) |
+| **Lec 91** | **How Transformer Attention Works by Hand (Q, K, V & Softmax)** | Scaled Dot-Product Attention, $\sqrt{d_k}$ & Causal Masking by Hand | [▶ Watch 4K Video](https://youtu.be/ebJzk1Tgaxc) · [⚡ Short](https://youtube.com/shorts/lW9pmH5CQUU) |
 
 ### 2. Chinese 4K Lectures ([▶ 官方完整系列播放列表 `PLB52YSkb7icg`](https://www.youtube.com/playlist?list=PLB52YSkb7icg) · 新课首发 [@InkStarSciAICN](https://www.youtube.com/@InkStarSciAICN))
 - **第 001 讲**：[从四维空间手算梯度下降：什么是机器学习](https://youtu.be/Tz3S-LgBm0I)（[📖 阅读讲义](./chapters/第001讲.md)）
@@ -56,7 +56,7 @@ Most machine learning courses either drown you in abstract symbols without geome
 - **第 005 讲**：[15行Python手写K近邻算法入门](https://youtu.be/Ycwb0rnx1js)（[📖 阅读讲义](./chapters/第005讲.md)）
 - **第 006 讲**：[NumPy矩阵向量化与广播手算，零循环重写KNN提速126倍](https://youtu.be/bd7ZSg7dkJc)（[📖 阅读讲义](./chapters/第006讲.md)）
 - **第 011 讲**：[空间的变形：矩阵与线性变换](https://youtu.be/Tjs4bZCITgg)（[📖 阅读讲义](./chapters/第011讲.md)）
-- **第 091 讲**：[把目光放在重要处：注意力机制 (Attention) 全程手算推导](https://youtu.be/QaojvWnT8Vo)（[📖 阅读讲义](./chapters/第091讲.md)）
+- **第 091 讲**：[把目光放在重要处：注意力机制 (Attention) 全程手算推导](https://youtu.be/uy3ISFFUTCk)（[📖 阅读讲义](./chapters/第091讲.md)）
 
 ---
 
@@ -206,7 +206,7 @@ Most machine learning courses either drown you in abstract symbols without geome
 
 | 讲次 | 标题 | 核心内容 |
 |---|---|---|
-| [第091讲](./chapters/第091讲.md) | [**把目光放在重要处：注意力机制**](./chapters/第091讲.md) · [🎬中文视频](https://youtu.be/QaojvWnT8Vo) [🎬EN Video](https://youtu.be/yva26kfgRrc) | 查询、键、值；注意力权重 |
+| [第091讲](./chapters/第091讲.md) | [**把目光放在重要处：注意力机制**](./chapters/第091讲.md) · [🎬中文视频](https://youtu.be/uy3ISFFUTCk) [🎬EN Video](https://youtu.be/ebJzk1Tgaxc) | 查询、键、值；注意力权重 |
 | [第092讲](./chapters/第092讲.md) | [**一眼看全文：Transformer**](./chapters/第092讲.md) | 自注意力、多头、位置编码、残差与归一化 |
 | [第093讲](./chapters/第093讲.md) | [**两条路线：BERT 与 GPT**](./chapters/第093讲.md) | 编码器与解码器、掩码语言模型、自回归 |
 | [第094讲](./chapters/第094讲.md) | [**读遍天下书：预训练与规模定律**](./chapters/第094讲.md) | 自监督、下一个词预测、规模定律、涌现 |

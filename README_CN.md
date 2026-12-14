@@ -32,7 +32,7 @@
 - **Lecture 13**: [Singular Value Decomposition (SVD) & Low-Rank Approximation](https://youtu.be/CWMgO5jYRZY)
 - **Lecture 14**: [Derivatives & Partial Derivatives: Stationary Points & Saddle Points](https://youtu.be/Ty2n3G9GDsU)
 - **Lecture 15**: [Gradients, Directional Derivatives & The Chain Rule: Backprop Engine](https://youtu.be/tkHwMyb5ZAA)
-- **Lecture 91**: [How Transformer Attention Works by Hand (Query, Key, Value & Softmax)](https://youtu.be/yva26kfgRrc) · [⚡ Short](https://youtube.com/shorts/lW9pmH5CQUU)
+- **Lecture 91**: [How Transformer Attention Works by Hand (Query, Key, Value & Softmax)](https://youtu.be/ebJzk1Tgaxc) · [⚡ Short](https://youtube.com/shorts/lW9pmH5CQUU)
 - **DeepSeek V4.1 Special**: [The \$0.10 AI Shockwave: How DeepSeek V4.1 Flash-1017 Triggers Wall Street's 2000 Cisco Moment](https://youtu.be/KG7a8bVL9HM) · [⚡ Short](https://youtube.com/shorts/WRqep4QaB-Y)
 - **Market Ledger Ep 02**: [Check the Ledger First: Meta's -\$2.12B FCF Shock, \$114 Brent vs. \$4,000 Gold & True Buybacks](https://youtu.be/EIzY6wfLQxc) · [⚡ Short](https://youtube.com/shorts/s6FreHANWHk)
 - **China Shenhua Deep-Dive**: [The \$14.5B Cash Fortress Wall Street Ignored: Inside China Shenhua's Integrated Energy Monopoly](https://youtu.be/nQuQNgCsRJc) · [⚡ Short](https://youtube.com/shorts/AD4bsA-Y3zI)
@@ -185,7 +185,7 @@
 
 | 讲次 | 标题 | 核心内容 |
 |---|---|---|
-| [第091讲](./chapters/第091讲.md) | [**把目光放在重要处：注意力机制**](./chapters/第091讲.md) · [🎬中文视频](https://youtu.be/hNS0pbMPPis) [🎬EN Video](https://youtu.be/yva26kfgRrc) | 查询、键、值；注意力权重 |
+| [第091讲](./chapters/第091讲.md) | [**把目光放在重要处：注意力机制**](./chapters/第091讲.md) · [🎬中文视频](https://youtu.be/hNS0pbMPPis) [🎬EN Video](https://youtu.be/ebJzk1Tgaxc) | 查询、键、值；注意力权重 |
 | [第092讲](./chapters/第092讲.md) | [**一眼看全文：Transformer**](./chapters/第092讲.md) | 自注意力、多头、位置编码、残差与归一化 |
 | [第093讲](./chapters/第093讲.md) | [**两条路线：BERT 与 GPT**](./chapters/第093讲.md) | 编码器与解码器、掩码语言模型、自回归 |
 | [第094讲](./chapters/第094讲.md) | [**读遍天下书：预训练与规模定律**](./chapters/第094讲.md) | 自监督、下一个词预测、规模定律、涌现 |
