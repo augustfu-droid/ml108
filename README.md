@@ -45,7 +45,7 @@ Most machine learning courses either drown you in abstract symbols without geome
 | **Lec 12** | **Eigenvalues & Eigenvectors Explained** | Spectral Theorem, Quadratic Forms & PCA Foundations | [▶ Watch 4K Video](https://youtu.be/OP7BhDeRlYw) |
 | **Lec 13** | **Singular Value Decomposition (SVD) & Low-Rank Approximation** | $A = U\Sigma V^\top$, Eckart–Young Theorem & Image Compression | [▶ Watch 4K Video](https://youtu.be/CWMgO5jYRZY) |
 | **Lec 14** | **Derivatives & Partial Derivatives** | Tangent Slopes, Stationary Points & Saddle Points | [▶ Watch 4K Video](https://youtu.be/Ty2n3G9GDsU) |
-| **Lec 15** | **Gradients, Directional Derivatives & The Chain Rule** | Steepest Ascent, Computation Graphs & Backprop Engine | [▶ Watch 4K Video](https://youtu.be/vZTQ8Qcai0s) |
+| **Lec 15** | **Gradients, Directional Derivatives & The Chain Rule** | Steepest Ascent, Computation Graphs & Backprop Engine | [▶ Watch 4K Video](https://youtu.be/tkHwMyb5ZAA) |
 | **Lec 91** | **How Transformer Attention Works by Hand (Q, K, V & Softmax)** | Scaled Dot-Product Attention, $\sqrt{d_k}$ & Causal Masking by Hand | [▶ Watch 4K Video](https://youtu.be/yva26kfgRrc) · [⚡ Short](https://youtube.com/shorts/lW9pmH5CQUU) |
 
 ### 2. Chinese 4K Lectures ([▶ 官方完整系列播放列表 `PLB52YSkb7icg`](https://www.youtube.com/playlist?list=PLB52YSkb7icg) · 新课首发 [@InkStarSciAICN](https://www.youtube.com/@InkStarSciAICN))
@@ -85,7 +85,7 @@ Most machine learning courses either drown you in abstract symbols without geome
 | [第012讲](./chapters/第012讲.md) | [**不变的方向：特征值与特征向量**](./chapters/第012讲.md) · [🎬EN Video](https://youtu.be/OP7BhDeRlYw) | 特征分解、对称矩阵、二次型 |
 | [第013讲](./chapters/第013讲.md) | [**万物皆可分解：奇异值分解**](./chapters/第013讲.md) · [🎬EN Video](https://youtu.be/CWMgO5jYRZY) | SVD、低秩近似、图像压缩 |
 | [第014讲](./chapters/第014讲.md) | [**变化的速度：导数与偏导数**](./chapters/第014讲.md) · [🎬EN Video](https://youtu.be/Ty2n3G9GDsU) | 导数、偏导、极值条件 |
-| [第015讲](./chapters/第015讲.md) | [**最陡的方向：梯度与链式法则**](./chapters/第015讲.md) · [🎬EN Video](https://youtu.be/vZTQ8Qcai0s) | 梯度、方向导数、复合函数求导 |
+| [第015讲](./chapters/第015讲.md) | [**最陡的方向：梯度与链式法则**](./chapters/第015讲.md) · [🎬EN Video](https://youtu.be/tkHwMyb5ZAA) | 梯度、方向导数、复合函数求导 |
 | [第016讲](./chapters/第016讲.md) | [**不确定的语言：概率基础**](./chapters/第016讲.md) | 样本空间、条件概率、独立性、贝叶斯公式 |
 | [第017讲](./chapters/第017讲.md) | [**分布的形状：随机变量与期望**](./chapters/第017讲.md) | 伯努利、二项、正态分布；期望、方差、协方差 |
 | [第018讲](./chapters/第018讲.md) | [**从数据反推世界：最大似然与信息论**](./chapters/第018讲.md) | 似然函数、最大似然估计、熵、交叉熵、KL 散度 |
