@@ -25,7 +25,8 @@ Most machine learning courses either drown you in abstract symbols without geome
 
 **Ink into Stars: 108 Lectures on Machine Learning** (`墨点成星：机器学习一百零八讲`) is a 12-Part, 108-Lecture master series (~36 hours of 4K animated video + 108 full textbook chapters with hand-worked examples, derivations, exercises, and full solutions).
 
-- **All 108 Full Textbook Chapters (Chinese)** are open-sourced in [`./chapters/`](./chapters/) (`第001讲.md` – `第108讲.md`), with English textbook editions in [`./chapters_en/`](./chapters_en/).
+- **Read for free.** Browse [all 108 chapters in Chinese](./chapters/) or try two [English samples](./chapters_en/). [Lecture 1](./chapters_en/Lecture_001_EN.md) trains an iris classifier. [Lecture 2](./chapters_en/Lecture_002_EN.md) shows how to split training, validation and test data.
+- **Study offline.** [Preview four diagrams](https://kestreldevtools.site/ml108.html#gallery), then decide if you want the [US$15 offline edition](https://www.creem.io/product/prod_7VTp3BZRCs2bQMqByuQXUl). It combines all 108 Chinese chapters and 165 illustrations in a single HTML file.
 - **4K Video Lectures** are distributed across our dedicated Science & AI channels and live course playlists:
   - 🇨🇳 **中文科学/AI 专号 ([@InkStarSciAICN](https://www.youtube.com/@InkStarSciAICN))**: 《墨点成星：机器学习 108 讲》后续新课与数理/AI 手算推导首发阵地（[已上线中文系列播放列表](https://www.youtube.com/playlist?list=PLB52YSkb7icg)）
   - 🌐 **English Science & AI Channel ([@InkStarSciAI](https://www.youtube.com/@InkStarSciAI))**: Upcoming 4K English ML 108 lectures, paper-and-pen math & Python/NumPy builds（[Live English Playlist](https://www.youtube.com/playlist?list=PLQ8UeKfoqQSw)）
