@@ -12,6 +12,8 @@
 
 本仓库完整开源《墨点成星：机器学习一百零八讲》全套 **十二篇 · 108 讲** 文字讲义（含完整数学推导、纸笔手算例题、Python/PyTorch 代码实现、课后习题与详细解析）。点击下方目录中的任意讲次即可直接阅读全文，配套 4K 动画成片正在我们的中英文 YouTube 频道持续更新。
 
+从[第 1 讲](./chapters/第001讲.md)开始，用 K 近邻给鸢尾花分类。中文 108 讲和[两讲英文试读](./chapters_en/)都可免费阅读。想断网看书，可以先[预览四张配图](https://kestreldevtools.site/ml108.html#gallery)。[US$15 离线版](https://www.creem.io/product/prod_7VTp3BZRCs2bQMqByuQXUl)把中文 108 讲和 165 张配图放在一个 HTML 文件里。
+
 ---
 
 ## 🎬 已上线 4K 课程成片与深度投研特辑
